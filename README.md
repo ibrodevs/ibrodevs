@@ -40,7 +40,7 @@ Operational workspace for travel orders, passengers, suppliers, finance and docu
 </td>
 <td width="50%" valign="top">
 
-### DoGO / Safa
+### Safa
 <sub>LOGISTICS · MOBILE</sub>
 
 Delivery platform with client and carrier workflows, multi-stop shipments, maps, payment and notification integrations.
