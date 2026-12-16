@@ -2,69 +2,205 @@
 
 # Ibrohim Abdraimov
 
-### Co-Founder at [Quantum Limited](https://quantum-limited.org) · Full-Stack Developer · Product Manager
+**Full-Stack Software Engineer · IT Project Manager**
 
-I design and ship web, mobile, CRM, and internal business products — from product discovery and UX to APIs, deployment, and iteration.
+I build web platforms, mobile applications, and business systems — from product requirements to APIs, interfaces, integrations, and deployment.
 
-[![Portfolio](https://img.shields.io/badge/Quantum_Limited-Portfolio-2563EB?style=for-the-badge)](https://quantum-limited.org)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/IbroAbdraimov)
-[![Email](https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ibroabdraimov20@gmail.com)
+Bishkek, Kyrgyzstan · Commercial experience since 2025 · Open to opportunities
 
-Bishkek, Kyrgyzstan · Open to selected product partnerships and collaborations
+[![Email](https://img.shields.io/badge/Email-Contact-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:ibroabdraimov20@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-24292f?style=flat-square&logo=telegram&logoColor=white)](https://t.me/IbroAbdraimov)
+[![Repositories](https://img.shields.io/badge/GitHub-Repositories-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/ibrodevs?tab=repositories)
 
 </div>
 
-## About me
+## Engineering focus
 
-I am a product-minded full-stack engineer based in Bishkek. I work across frontend, backend, mobile, infrastructure, and product management, with a strong focus on turning business problems into clear, maintainable digital products.
+| Backend & architecture | Frontend & mobile | Product delivery |
+| :--- | :--- | :--- |
+| REST APIs, relational databases, authentication, role-based access and integrations | Responsive interfaces, cross-platform apps, localization and reusable components | Requirements, UX flows, technical planning, team coordination and deployment |
 
-- Co-Founder of [Quantum Limited](https://quantum-limited.org)
-- Full product cycle: discovery, UX, architecture, development, deployment, and iteration
-- Experience with public-sector, education, travel, mobility, and family-safety products
-- Multilingual products for Central Asian and international audiences
-- Comfortable leading delivery while remaining hands-on with code
+## Selected projects
 
-## Selected work
+A selection of products I have developed or contributed to, including commercial and personal projects.
 
-| Project | What it solves | Stack | Links |
-|---|---|---|---|
-| **Family Security** | A cross-platform family-safety product with location tracking, platform-adaptive maps, safety tools, background services, and parental controls. | Flutter, Riverpod, Firebase, WebRTC, Django REST | [Mobile](https://github.com/ibrodevs/Baby-locator) · [API](https://github.com/ibrodevs/Baby-locator-backend) |
-| **Bali Bike Rental** | A multilingual scooter discovery and booking experience built for international travelers in Bali. | Next.js, TypeScript, Framer Motion, REST API | [Live](https://www.bali.bike) · [Code](https://github.com/ibrodevs/bali-front) |
-| **Travel Hub CRM** | A role-based operational workspace for travel orders, passengers, services, finance, documents, suppliers, and team communication. | React, JSX, modular UI system | [Demo](https://crm-admin-theta.vercel.app) · [Code](https://github.com/ibrodevs/CRM-Admin) |
-| **Dordoi Association** | A multilingual institutional platform covering the association's companies, social impact, news, media, projects, and partners. | React, Vite, i18next, Django REST, PostgreSQL | [Live](https://www.dordoi.info) · [Code](https://github.com/ibrodevs/Dordoi-Association-Front) |
-| **SU Medical School** | A content-rich university platform for admissions, academics, student life, research, publications, news, and institutional information. | React, Vite, Django REST, PostgreSQL, S3 | [Live](https://www.su-medical-school.com) · [Code](https://github.com/ibrodevs/SU_med_front) |
-| **DayCore** | A personal productivity platform for daily planning, tasks, habits, calendar events, focus sessions, and progress insights. | Next.js, TypeScript, Django REST, JWT | [Demo](https://daycore-ibro.vercel.app) · [Code](https://github.com/ibrodevs/Daycore-frontend) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Technology
+### Travel Hub CRM
+<sub>BUSINESS SYSTEMS · FULL-STACK</sub>
 
-| Area | Tools |
-|---|---|
-| **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Framer Motion |
-| **Backend** | Python, Django, Django REST Framework, JWT, PostgreSQL, Supabase |
-| **Mobile** | Flutter, Dart, Firebase, RevenueCat, platform integrations |
-| **Infrastructure** | Docker, Nginx, Gunicorn, Vercel, AWS S3, Linux, GitHub Actions |
-| **Product & Design** | Figma, design systems, UX flows, requirements, Agile delivery |
+Operational workspace for travel orders, passengers, suppliers, finance and documents. The architecture includes organization isolation, role-based permissions and a Next.js backend-for-frontend with HttpOnly sessions.
 
-## How I work
+**Next.js · React · Django REST · PostgreSQL**
 
-1. Start with the user and business problem, not a list of features.
-2. Build a clear product flow and maintainable architecture.
-3. Ship a usable version early, measure feedback, and improve deliberately.
-4. Treat design, performance, reliability, and communication as part of engineering.
+[Frontend](https://github.com/ibrodevs/CRM-Admin) · [Backend](https://github.com/ibrodevs/CRM-AVIA-BACKEND)
 
-## Current focus
+</td>
+<td width="50%" valign="top">
 
-- Building DayCore as a practical productivity product
-- Developing CRM and internal automation systems for service businesses
-- Shipping client products through Quantum Limited
-- Improving production architecture, observability, and delivery workflows
+### DoGO / Safa
+<sub>LOGISTICS · MOBILE</sub>
 
-## Contact
+Delivery platform with client and carrier workflows, multi-stop shipments, maps, payment and notification integrations.
 
-If you are building a CRM, internal platform, marketplace, mobile application, or multilingual website, I would be glad to discuss the product and its technical direction.
+**Flutter · Django REST · PostgreSQL · Firebase · Yandex MapKit**
 
-- Company: [quantum-limited.org](https://quantum-limited.org)
-- Telegram: [@IbroAbdraimov](https://t.me/IbroAbdraimov)
-- Instagram: [@byibro](https://instagram.com/byibro)
-- Email: [ibroabdraimov20@gmail.com](mailto:ibroabdraimov20@gmail.com)
+[Mobile](https://github.com/ibrodevs/Safa-app) · [Backend](https://github.com/ibrodevs/Safa-app-backend)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Family Security
+<sub>FAMILY SAFETY · MOBILE</sub>
+
+Cross-platform family safety application with location sharing, adaptive maps, notifications, parental controls and platform-specific integrations.
+
+**Flutter · Riverpod · Firebase · Django REST**
+
+[Mobile](https://github.com/ibrodevs/Baby-locator) · [Backend](https://github.com/ibrodevs/Baby-locator-backend)
+
+</td>
+<td width="50%" valign="top">
+
+### Bali Bike Rental
+<sub>TRAVEL · INTERNATIONAL WEB</sub>
+
+Scooter discovery and booking experience with an API-powered catalog, customer accounts, six interface languages and multi-currency pricing.
+
+**Next.js · TypeScript · Framer Motion · REST API**
+
+[Website](https://www.bali.bike) · [Frontend](https://github.com/ibrodevs/bali-front)
+
+</td>
+</tr>
+</table>
+
+## SU Solutions — team contributions
+
+Selected institutional and education projects I contributed to through [SU Solutions](https://github.com/su-solutions).
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Student Voting Platform
+<sub>EDTECH · TRANSACTIONAL BACKEND</sub>
+
+University election platform designed around ballot secrecy, atomic vote recording and database-level prevention of duplicate voting.
+
+**Next.js · Django REST · PostgreSQL · Celery · Redis**
+
+[Frontend](https://github.com/su-solutions/Vote-platform-frontend) · [Backend](https://github.com/su-solutions/Vote-platform-backend)
+
+</td>
+<td width="50%" valign="top">
+
+### Salymbekov University
+<sub>EDTECH · CMS</sub>
+
+University web platform with content management, multilingual navigation, document galleries and anonymous appeal workflows.
+
+**React · Vite · CMS · REST API**
+
+[Frontend](https://github.com/su-solutions/salymbekov-frontend) · [Backend](https://github.com/su-solutions/Salymbekov-backend-main)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Dordoi Association
+<sub>INSTITUTIONAL WEB · MULTILINGUAL</sub>
+
+Digital platform presenting organizations, news, media, social initiatives and international partnerships in Kyrgyz, Russian and English.
+
+**React · Vite · i18next · Django REST**
+
+[Website](https://www.dordoi.info) · [Frontend](https://github.com/su-solutions/Dordoi-Association-Front) · [Backend](https://github.com/su-solutions/Dordoi-Association-Back)
+
+</td>
+<td width="50%" valign="top">
+
+### SU Medical School
+<sub>EDTECH · CONTENT PLATFORM</sub>
+
+Multilingual platform for admissions, academics, student life, research and publications, integrated with editorial administration.
+
+**React · Vite · Django REST · PostgreSQL**
+
+[Website](https://www.su-medical-school.com) · [Frontend](https://github.com/su-solutions/SU_med_front)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary>More team contributions</summary>
+
+| Project | Repositories |
+| :--- | :--- |
+| Salymbekov University College | [Frontend](https://github.com/su-solutions/SU_college_front) · [Backend](https://github.com/su-solutions/su-college-backend) |
+| SU Digital Library | [Frontend](https://github.com/su-solutions/Su-library) · [Backend](https://github.com/su-solutions/e-library-back) |
+| Physical Academy | [Frontend](https://github.com/su-solutions/Physical-Academy-Front) · [Backend](https://github.com/su-solutions/Physical-Academy-Back) |
+| Issyk-Kul platform | [Frontend](https://github.com/su-solutions/Issyk-Kul-frontend) · [Backend](https://github.com/su-solutions/ik-backend) |
+
+</details>
+
+## Personal products
+
+**DayCore** — a personal productivity workspace connecting daily planning, tasks, habits, calendar events, focus sessions and progress insights.  
+Next.js · TypeScript · Django REST · JWT  
+[Demo](https://daycore-ibro.vercel.app) · [Frontend](https://github.com/ibrodevs/Daycore-frontend) · [Backend](https://github.com/ibrodevs/Daycore-backend)
+
+**Truck AI Assistant** — an AI-oriented logistics platform project with a React frontend and Django backend configured for Gemini integration.  
+React · Python · Django REST · Gemini  
+[Frontend](https://github.com/ibrodevs/truck-ai-assistent-frontend) · [Backend](https://github.com/ibrodevs/truck-ai-assistent-backend)
+
+## Technology stack
+
+<div align="center">
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-24292f?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-24292f?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-24292f?style=flat-square&logo=redis&logoColor=white)
+
+**Frontend & mobile**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-24292f?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-24292f?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-24292f?style=flat-square&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-24292f?style=flat-square&logo=firebase&logoColor=white)
+
+**Infrastructure & delivery**
+
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-24292f?style=flat-square&logo=linux&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-24292f?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-24292f?style=flat-square&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-24292f?style=flat-square&logo=figma&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+**Building software that solves real problems.**
+
+Open to Full-Stack Engineering, Backend Engineering, and IT Project Management opportunities.
+
+[Email](mailto:ibroabdraimov20@gmail.com) · [Telegram](https://t.me/IbroAbdraimov)
+
+</div>
